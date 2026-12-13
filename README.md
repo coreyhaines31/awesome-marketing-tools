@@ -99,6 +99,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Customer Rail](https://customerrail.com) - CRM for product-led SaaS that combines people, product usage, and revenue (by Corey). Agent-ready (API).
 - [folk](https://www.folk.app) - AI CRM for prospecting, engaging, and closing deals. Agent-ready (API).
 - [HubSpot](https://www.hubspot.com) - CRM platform with marketing, sales, and customer service software. Agent-ready (API, MCP, CLI).
+- [Lead Scorer](https://lead-scorer.com) - Monitor market signals, schedule approved LinkedIn content, qualify leads, and track B2B sales opportunities. Agent-ready (MCP).
 - [Pipedrive](https://www.pipedrive.com) - Sales CRM and pipeline management software. Agent-ready (API).
 - [Salesforce](https://www.salesforce.com) - CRM platform for sales, service, and marketing teams. Agent-ready (API, MCP, CLI).
 - [Zoho CRM](https://www.zoho.com/crm/) - Sales CRM for managing sales operations and deals. Agent-ready (API).
