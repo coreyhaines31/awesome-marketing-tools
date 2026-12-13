@@ -38,6 +38,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [LinkJolt](https://www.linkjolt.io) - Affiliate program software for SaaS with link and coupon tracking and Stripe payouts. Agent-ready (API, MCP).
 - [Mention Me](https://www.mention-me.com) - Referral marketing platform that turns existing customers into a growth channel. Agent-ready (API).
 - [Modash](https://www.modash.io) - Influencer marketing platform to find, analyze, and monitor creators. Agent-ready (API).
+- [Nolyn](https://www.nolyn.ai/) - Finds creators and checks campaign results using public social data. Agent-ready (MCP).
 - [PartnerStack](https://partnerstack.com) - Partner ecosystem platform for SaaS affiliate, referral, and reseller programs. Agent-ready (API, MCP).
 - [PartnerTide](https://partnertide.com) - Affiliate and referral software for SaaS that pays commissions from paid invoices (by Corey).
 - [Rewardful](https://www.rewardful.com) - Affiliate and customer referral tracking software for SaaS. Agent-ready (API).
