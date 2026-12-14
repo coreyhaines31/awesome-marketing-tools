@@ -271,6 +271,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Buffer](https://buffer.com) - Social media scheduling, publishing, and analytics. Agent-ready (API, MCP).
 - [goodfolk](https://github.com/coreyhaines31/goodfolk) - Employee-generated content platform that helps teams post on LinkedIn and X (by Corey).
 - [Hootsuite](https://www.hootsuite.com) - Social media management with scheduling, analytics, and social listening. Agent-ready (API).
+- [iFollowTracker](https://www.ifollowtracker.com) - Shows who a public Instagram account recently followed, without an Instagram login.
 - [Later](https://later.com) - Social media management and influencer marketing platform.
 - [Post Bridge](https://www.post-bridge.com) - Post content to many social platforms at once. Agent-ready (API, MCP, CLI).
 - [PostOnce](https://postonce.to) - Auto-posts your TikTok, Instagram, or YouTube videos to other platforms. Agent-ready (API, MCP).
