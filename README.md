@@ -210,6 +210,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [ScrapeWhale](https://scrapewhale.dev) - Web data API for brand research: traffic estimates, ads, and social profiles. Agent-ready (API, MCP).
 - [SignalShelf](https://signalshelf.dev) - API for public reviews, app listings, and news about products and competitors. Agent-ready (API, MCP).
 - [Similarweb](https://www.similarweb.com) - Digital market intelligence with website traffic and competitor data. Agent-ready (API, MCP).
+- [Social Fetch](https://www.socialfetch.dev) - Social media data API for TikTok, Instagram, YouTube, X, and Reddit. Agent-ready (API, MCP).
 - [SocialToAI](https://socialtoai.com) - Social media data for AI agents from Reddit, TikTok, RedNote, and more. Agent-ready (API, MCP).
 - [SparkToro](https://sparktoro.com) - Audience research showing what websites, podcasts, and accounts your audience follows.
 - [SpecStream](https://specstream.ai) - Live web data for search, extraction, enrichment, and monitoring. Agent-ready (API, MCP, CLI).
