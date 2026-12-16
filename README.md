@@ -37,6 +37,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Introw](https://www.introw.com) - Partner relationship management with partner portals, deal registration, and CRM sync. Agent-ready (MCP).
 - [LinkJolt](https://www.linkjolt.io) - Affiliate program software for SaaS with link and coupon tracking and Stripe payouts. Agent-ready (API, MCP).
 - [Mention Me](https://www.mention-me.com) - Referral marketing platform that turns existing customers into a growth channel. Agent-ready (API).
+- [MentionDock](https://mentiondock.com/) - Find Instagram and TikTok creators and review their recent posts. Agent-ready (MCP, CLI).
 - [Modash](https://www.modash.io) - Influencer marketing platform to find, analyze, and monitor creators. Agent-ready (API).
 - [PartnerStack](https://partnerstack.com) - Partner ecosystem platform for SaaS affiliate, referral, and reseller programs. Agent-ready (API, MCP).
 - [PartnerTide](https://partnertide.com) - Affiliate and referral software for SaaS that pays commissions from paid invoices (by Corey).
