@@ -275,6 +275,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Post Bridge](https://www.post-bridge.com) - Post content to many social platforms at once. Agent-ready (API, MCP, CLI).
 - [PostOnce](https://postonce.to) - Auto-posts your TikTok, Instagram, or YouTube videos to other platforms. Agent-ready (API, MCP).
 - [Publora](https://publora.com) - Social media scheduler and publishing API for ten social platforms. Agent-ready (API, MCP).
+- [ReBrandOS](https://www.rebrandos.com) - Social media tool for agencies writing posts in ChatGPT or Claude, with client approvals. Agent-ready (API, MCP).
 - [Sprout Social](https://sproutsocial.com) - Social media management for publishing, engagement, and analytics. Agent-ready (API).
 - [Tublish](https://tublish.com) - Post to many social platforms at once, plus a link-in-bio page. Agent-ready (API, MCP).
 - [Typefully](https://typefully.com) - Write, schedule, and publish posts to X, LinkedIn, Threads, and Bluesky. Agent-ready (API, MCP).
