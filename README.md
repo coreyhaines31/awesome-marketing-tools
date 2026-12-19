@@ -180,6 +180,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Hunter](https://hunter.io) - Finds and verifies professional email addresses and sends cold emails. Agent-ready (API, MCP).
 - [Instantly](https://instantly.ai) - Cold email outreach with a B2B lead database and deliverability tools. Agent-ready (API, MCP).
 - [LeadMagic](https://leadmagic.io) - B2B prospecting and enrichment for work emails and mobile numbers. Agent-ready (API, MCP, CLI).
+- [traxy](https://traxy.ai) - AI GTM engine for B2B teams for ICP prospecting, contact enrichment, and LinkedIn and email outbound campaigns. Agent-ready (API, MCP, npm).
 - [lemlist](https://www.lemlist.com) - Multichannel outbound across email, LinkedIn, and calls with verified contacts. Agent-ready (API, MCP, CLI).
 - [Outreach](https://www.outreach.ai) - Sales engagement and revenue platform for sequences, forecasting, and deal management. Agent-ready (API, MCP).
 - [RB2B](https://www.rb2b.com) - Identifies people visiting your website and sends them to Slack or CRM.
