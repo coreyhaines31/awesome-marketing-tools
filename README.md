@@ -29,6 +29,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 
 ## [Affiliate and Partner Marketing](https://martechhunt.com/categories/influencer-affiliate)
 
+- [B2B Influencers](https://b2binfluencer.marketing/) - Find B2B creators, newsletters and podcasts by topic and see who sponsors them. Agent-ready (API, MCP).
 - [Crossbeam](https://www.crossbeam.com) - Partner ecosystem platform for finding account overlaps and co-selling with partners. Agent-ready (API, MCP).
 - [Dub](https://dub.co) - Link attribution platform for short links, conversion tracking, and affiliate programs. Agent-ready (API).
 - [FirstPromoter](https://firstpromoter.com) - Affiliate and referral program software for SaaS companies. Agent-ready (API).
