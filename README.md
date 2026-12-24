@@ -283,6 +283,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 
 - [Contentful](https://www.contentful.com) - Headless content platform for managing content across channels. Agent-ready (API, CLI).
 - [Framer](https://www.framer.com) - Website builder with a CMS, hosting, analytics, and an AI design agent. Agent-ready (API).
+- [Plandalf](https://plandalf.com) - Branded checkouts for existing websites, with order bumps, upsells, and deadline timers. Agent-ready (API, MCP).
 - [Ploy](https://ploy.ai) - AI marketing platform for building pages, SEO, and website conversion. Agent-ready (MCP, CLI).
 - [Sanity](https://www.sanity.io) - Content platform with a structured, schema-as-code headless CMS. Agent-ready (API, CLI).
 - [Shopify](https://www.shopify.com) - Commerce platform for building and running online stores. Agent-ready (API, CLI).
