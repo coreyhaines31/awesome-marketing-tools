@@ -45,6 +45,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 
 ## AI Search Visibility
 
+- [Am I the Answer](https://amitheanswer.com) - Checks whether AI answer engines recommend a local business, with transcripts and fixes.
 - [cloro](https://cloro.com) - API that returns parsed answers and citations from ChatGPT, Gemini, and Google AI Mode. Agent-ready (API, MCP).
 - [Omnia](https://www.useomnia.com) - AI visibility tracking for ChatGPT, Perplexity, Claude, and Google AI Overviews. Agent-ready (API, MCP).
 - [Otterly.AI](https://otterly.ai) - Monitors how AI search engines mention and cite your brand and website. Agent-ready (API).
