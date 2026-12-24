@@ -42,6 +42,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [PartnerTide](https://partnertide.com) - Affiliate and referral software for SaaS that pays commissions from paid invoices (by Corey).
 - [Rewardful](https://www.rewardful.com) - Affiliate and customer referral tracking software for SaaS. Agent-ready (API).
 - [Tolt](https://tolt.com) - Affiliate program software for SaaS that works with Stripe, Paddle, and Chargebee. Agent-ready (API, MCP).
+- [whichprogram](https://github.com/blogmojo/whichprogram-connectors) - Finds affiliate programs by country and compares commissions and cookie windows. Agent-ready (MCP).
 
 ## AI Search Visibility
 
