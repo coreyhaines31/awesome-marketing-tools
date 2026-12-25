@@ -181,6 +181,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Instantly](https://instantly.ai) - Cold email outreach with a B2B lead database and deliverability tools. Agent-ready (API, MCP).
 - [LeadMagic](https://leadmagic.io) - B2B prospecting and enrichment for work emails and mobile numbers. Agent-ready (API, MCP, CLI).
 - [lemlist](https://www.lemlist.com) - Multichannel outbound across email, LinkedIn, and calls with verified contacts. Agent-ready (API, MCP, CLI).
+- [LinkedCamp](https://www.linkedcamp.com) - LinkedIn and email outreach campaigns with a unified inbox and analytics. Agent-ready (API, MCP).
 - [Outreach](https://www.outreach.ai) - Sales engagement and revenue platform for sequences, forecasting, and deal management. Agent-ready (API, MCP).
 - [RB2B](https://www.rb2b.com) - Identifies people visiting your website and sends them to Slack or CRM.
 - [rowbound](https://github.com/eliasstravik/rowbound) - Open-source CLI and MCP server for data enrichment in Google Sheets. Agent-ready (MCP, CLI).
