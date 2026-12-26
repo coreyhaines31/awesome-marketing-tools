@@ -185,6 +185,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [RB2B](https://www.rb2b.com) - Identifies people visiting your website and sends them to Slack or CRM.
 - [rowbound](https://github.com/eliasstravik/rowbound) - Open-source CLI and MCP server for data enrichment in Google Sheets. Agent-ready (MCP, CLI).
 - [Salesloft](https://www.salesloft.com) - Sales engagement platform that turns buyer signals into actions. Agent-ready (API).
+- [Scrapevia](https://scrapevia.com) - Finds Instagram businesses with public emails and checks which addresses work.
 - [SitesUsing](https://sitesusing.com) - Find websites by the technologies they use and export lists as CSV (by Corey). Agent-ready (API, MCP).
 - [Snov.io](https://snov.io) - Lead finding, email and phone enrichment, and cold outreach automation. Agent-ready (API).
 - [TheirStack](https://theirstack.com) - Job postings and technographics data for finding companies by hiring and tech stack. Agent-ready (API, MCP).
