@@ -124,6 +124,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Loom](https://www.loom.com) - Screen and camera recording with video sharing.
 - [Relayer](https://relayer.app) - Client review for agencies: collect feedback on creative and submit one round (by Corey). Agent-ready (MCP).
 - [Synthesia](https://www.synthesia.io) - AI video platform with avatars for business video in many languages. Agent-ready (API).
+- [Videofy](https://videofy.now) - Makes short motion-graphics promo videos from one sentence and a web address. Agent-ready (API, MCP).
 - [Wavegrain](https://wavegrain.com) - Creates and schedules branded TikTok slideshows and Instagram carousels. Agent-ready (API, MCP).
 - [WaveSpeedAI](https://wavespeed.ai) - One API for many image, video, and audio generation models. Agent-ready (API, MCP, CLI).
 - [Wistia](https://wistia.com) - Video hosting, webinars, and engagement analytics for business. Agent-ready (API).
