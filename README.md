@@ -89,6 +89,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Make](https://www.make.com) - Visual no-code platform for building automated and AI agent workflows. Agent-ready (API, MCP).
 - [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Open-source marketing skills library for AI coding agents (by Corey).
 - [n8n](https://n8n.io) - Workflow automation platform combining AI capabilities with code or no-code building. Agent-ready (API, CLI).
+- [Xyper Market Agent](https://github.com/Xyper-market/xyper-market-agent) - Codex plugin for [Xyper Market](https://xyper.market) campaign participation, content submissions, and reward claims.
 - [Zapier](https://zapier.com) - Workflow automation and AI agents connecting thousands of apps. Agent-ready (API, MCP, CLI).
 
 ## [CRM](https://martechhunt.com/categories/crm)
