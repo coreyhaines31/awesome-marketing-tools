@@ -76,6 +76,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Pendo](https://www.pendo.io) - Product analytics and in-app guidance for tracking feature adoption. Agent-ready (API).
 - [Plausible](https://plausible.io) - Lightweight, open-source, privacy-friendly web analytics. Agent-ready (API).
 - [PostHog](https://posthog.com) - Open-source product analytics with session replay, feature flags, and experiments. Agent-ready (API, MCP, CLI).
+- [QRlanza](https://qrlanza.com) - Dynamic QR codes and branded short links with scan analytics and client workspaces. Agent-ready (API, MCP).
 - [Segment](https://www.twilio.com/en-us/segment) - Customer data platform for collecting, unifying, and routing customer data. Agent-ready (API).
 - [Supermetrics](https://supermetrics.com) - Marketing data pipeline that pulls ad, analytics, and social data into reports. Agent-ready (API, MCP).
 - [TracerKit](https://tracerkit.com) - Tag management that verifies tracking pixels fire and alerts when they stop (by Corey). Agent-ready (API, CLI).
