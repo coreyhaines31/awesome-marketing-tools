@@ -276,6 +276,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [PostOnce](https://postonce.to) - Auto-posts your TikTok, Instagram, or YouTube videos to other platforms. Agent-ready (API, MCP).
 - [Publora](https://publora.com) - Social media scheduler and publishing API for ten social platforms. Agent-ready (API, MCP).
 - [Sprout Social](https://sproutsocial.com) - Social media management for publishing, engagement, and analytics. Agent-ready (API).
+- [Tribuna](https://tribuna.clariva.tech) - Writes LinkedIn posts from your weekly answers and publishes them after approval.
 - [Tublish](https://tublish.com) - Post to many social platforms at once, plus a link-in-bio page. Agent-ready (API, MCP).
 - [Typefully](https://typefully.com) - Write, schedule, and publish posts to X, LinkedIn, Threads, and Bluesky. Agent-ready (API, MCP).
 
