@@ -281,6 +281,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 
 ## [Websites and Landing Pages](https://martechhunt.com/categories/websites-cms)
 
+- [Captino](https://captino.io) - Build landing pages and connect them into sales funnels without writing code.
 - [Contentful](https://www.contentful.com) - Headless content platform for managing content across channels. Agent-ready (API, CLI).
 - [Framer](https://www.framer.com) - Website builder with a CMS, hosting, analytics, and an AI design agent. Agent-ready (API).
 - [Ploy](https://ploy.ai) - AI marketing platform for building pages, SEO, and website conversion. Agent-ready (MCP, CLI).
