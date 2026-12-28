@@ -273,6 +273,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Hootsuite](https://www.hootsuite.com) - Social media management with scheduling, analytics, and social listening. Agent-ready (API).
 - [Later](https://later.com) - Social media management and influencer marketing platform.
 - [Post Bridge](https://www.post-bridge.com) - Post content to many social platforms at once. Agent-ready (API, MCP, CLI).
+- [PostedBoss](https://postedboss.pages.dev) - Schedules client posts and shows which went live or were refused.
 - [PostOnce](https://postonce.to) - Auto-posts your TikTok, Instagram, or YouTube videos to other platforms. Agent-ready (API, MCP).
 - [Publora](https://publora.com) - Social media scheduler and publishing API for ten social platforms. Agent-ready (API, MCP).
 - [Sprout Social](https://sproutsocial.com) - Social media management for publishing, engagement, and analytics. Agent-ready (API).
