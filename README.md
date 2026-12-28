@@ -224,6 +224,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [LinkedIn Ads](https://business.linkedin.com/advertise/ads) - Self-serve ads targeting LinkedIn members by job title, company, and industry. Agent-ready (API).
 - [Meta Ads](https://www.facebook.com/business/ads) - Ads across Facebook, Instagram, Messenger, and WhatsApp. Agent-ready (API, MCP).
 - [Microsoft Advertising](https://about.ads.microsoft.com) - Search and audience advertising across Bing and Microsoft properties. Agent-ready (API).
+- [Pilot](https://pilot.braike.com) - Connects ad accounts on 16 platforms to AI assistants for analysis and campaign changes. Agent-ready (MCP, CLI).
 - [Reddit Ads](https://www.business.reddit.com) - Advertising to Reddit communities by interest and conversation. Agent-ready (API).
 - [TikTok Ads](https://ads.tiktok.com/business/) - Advertising platform for TikTok's short-form video audience. Agent-ready (API).
 
