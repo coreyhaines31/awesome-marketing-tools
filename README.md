@@ -278,6 +278,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Sprout Social](https://sproutsocial.com) - Social media management for publishing, engagement, and analytics. Agent-ready (API).
 - [Tublish](https://tublish.com) - Post to many social platforms at once, plus a link-in-bio page. Agent-ready (API, MCP).
 - [Typefully](https://typefully.com) - Write, schedule, and publish posts to X, LinkedIn, Threads, and Bluesky. Agent-ready (API, MCP).
+- [Zumpo](https://zumpo.io) - Schedule social posts and compare post metrics across connected accounts. Agent-ready (API, MCP).
 
 ## [Websites and Landing Pages](https://martechhunt.com/categories/websites-cms)
 
