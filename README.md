@@ -268,6 +268,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 
 ## [Social Media](https://martechhunt.com/categories/social-media)
 
+- [Blotato](https://www.blotato.com) - Social media scheduling, comment-to-DM automations, AI images and videos, and analytics. Agent-ready (API, MCP).
 - [Buffer](https://buffer.com) - Social media scheduling, publishing, and analytics. Agent-ready (API, MCP).
 - [goodfolk](https://github.com/coreyhaines31/goodfolk) - Employee-generated content platform that helps teams post on LinkedIn and X (by Corey).
 - [Hootsuite](https://www.hootsuite.com) - Social media management with scheduling, analytics, and social listening. Agent-ready (API).
