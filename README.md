@@ -194,6 +194,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 
 - [Adlicio](https://tryadlicio.com) - Collects customer comments and reviews from Reddit, Amazon, and more for research. Agent-ready (API, MCP, CLI).
 - [Adspy](https://www.adspy.sh) - Ad research on brands' Meta and Google ads through an MCP server. Agent-ready (API, MCP).
+- [Altworthy](https://altworthy.com) - Compares alternatives to Big Tech software by ownership, pricing and licensing. Agent-ready (MCP).
 - [Apify](https://apify.com) - Marketplace of ready-made web scrapers and automation tools. Agent-ready (API, MCP, CLI).
 - [Baxter](https://frombaxter.com) - Paste any URL for brand, SEO, competitor, and marketing strategy insights (by Corey).
 - [Browserbase](https://www.browserbase.com) - Headless browsers in the cloud for agents and web automation. Agent-ready (API, MCP).
