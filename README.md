@@ -227,6 +227,8 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Reddit Ads](https://www.business.reddit.com) - Advertising to Reddit communities by interest and conversation. Agent-ready (API).
 - [TikTok Ads](https://ads.tiktok.com/business/) - Advertising platform for TikTok's short-form video audience. Agent-ready (API).
 
+- [ROAZ](https://roaz.app) - Read-only Meta Ads and Google Ads analytics for brands and agencies, with a hosted MCP server. Agent-ready (MCP).
+
 ## [Reviews and Reputation](https://martechhunt.com/categories/reviews-reputation)
 
 - [Capterra](https://www.capterra.com) - Software discovery and comparison site backed by verified user reviews.
