@@ -60,6 +60,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Grammarly](https://www.grammarly.com) - AI writing assistant for grammar, tone, and text generation across apps.
 - [Jasper](https://www.jasper.ai) - AI agents and workflows for marketing content creation. Agent-ready (API).
 - [Marcora](https://marcora.ai) - Shared source of positioning, brand voice, and product facts for AI tools. Agent-ready (API, MCP).
+- [Postbing](https://www.postbing.com) - Done-for-you auto-blogging and programmatic SEO that plans, writes, and publishes articles. Agent-ready (API, MCP, CLI).
 - [Writer](https://writer.com) - Enterprise AI platform for content generation and business workflows. Agent-ready (API).
 
 ## [Analytics](https://martechhunt.com/categories/analytics)
