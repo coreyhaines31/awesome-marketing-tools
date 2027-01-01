@@ -155,6 +155,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Cal.com](https://cal.com) - Open-source scheduling software for online bookings. Agent-ready (API).
 - [Calendly](https://calendly.com) - Meeting scheduling with routing, reminders, and follow-up. Agent-ready (API, MCP).
 - [Demio](https://www.demio.com) - Browser-based webinar software for marketers. Agent-ready (API).
+- [Eventtia](https://www.eventtia.com) - Manages event registration, ticketing, communications, and attendee check-in. Agent-ready (MCP).
 - [Livestorm](https://livestorm.co) - Webinar and virtual event platform for marketing teams. Agent-ready (API, MCP).
 - [Luma](https://luma.com) - Event pages, invitations, and ticketing for hosting events. Agent-ready (API).
 - [SavvyCal](https://savvycal.com) - Scheduling links that let invitees overlay their own calendar. Agent-ready (API, MCP).
