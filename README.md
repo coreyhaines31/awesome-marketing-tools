@@ -242,6 +242,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [AISA](https://aisa.one) - Company, people, keyword, and AI answer data for AI agents, priced per result. Agent-ready (API, MCP, CLI).
 - [ASOScan](https://asoscan.com) - App Store Optimization for iOS and Android: keywords, rank tracking, and competitors. Agent-ready (API, MCP).
 - [DataForSEO](https://dataforseo.com) - SEO data APIs for SERPs, keywords, backlinks, and on-page analysis. Agent-ready (API).
+- [Free Sitemap Checker](https://sitemap.stunlist.com) - Finds a site's XML sitemap and checks its URLs for errors, redirects, and noindex.
 - [GoAnyAPI](https://goanyapi.com) - One API key for SEO, Google Ads, social, and AI search data. Agent-ready (API, MCP, CLI).
 - [Google Search Console](https://search.google.com/search-console/about) - Free Google tool for measuring search traffic and fixing indexing issues. Agent-ready (API).
 - [Keywords Everywhere](https://keywordseverywhere.com) - Browser extension showing search volume, CPC, and competition data. Agent-ready (API).
