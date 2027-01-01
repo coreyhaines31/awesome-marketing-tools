@@ -40,6 +40,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [Modash](https://www.modash.io) - Influencer marketing platform to find, analyze, and monitor creators. Agent-ready (API).
 - [PartnerStack](https://partnerstack.com) - Partner ecosystem platform for SaaS affiliate, referral, and reseller programs. Agent-ready (API, MCP).
 - [PartnerTide](https://partnertide.com) - Affiliate and referral software for SaaS that pays commissions from paid invoices (by Corey).
+- [Referral Commission Calculator](https://miracletools.studio/free/referral-commission-calculator/) - Free calculator for net referral commission per sale, break-even clicks, and earnings per click.
 - [Rewardful](https://www.rewardful.com) - Affiliate and customer referral tracking software for SaaS. Agent-ready (API).
 - [Tolt](https://tolt.com) - Affiliate program software for SaaS that works with Stripe, Paddle, and Chargebee. Agent-ready (API, MCP).
 
