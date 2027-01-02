@@ -119,6 +119,7 @@ Tools are grouped by what they do and listed alphabetically within each category
 - [CardCrafter](https://www.cardcrafter.cn) - AI image cards for Chinese social platforms like Xiaohongshu and Weibo. Agent-ready (API, MCP).
 - [Descript](https://www.descript.com) - Video and audio editor where you edit media by editing the transcript.
 - [Figma](https://www.figma.com) - Collaborative design canvas for interfaces, prototypes, and marketing assets. Agent-ready (API, MCP).
+- [GenPlenty](https://genplenty.com/) - Animates product photos from text prompts for camera and subject motion. Agent-ready (MCP).
 - [HeyGen](https://www.heygen.com) - AI avatar video generation from text scripts. Agent-ready (API, MCP).
 - [Hyperframes](https://github.com/heygen-com/hyperframes) - Open-source video framework from HeyGen that renders HTML to MP4. Agent-ready (CLI).
 - [Loom](https://www.loom.com) - Screen and camera recording with video sharing.
